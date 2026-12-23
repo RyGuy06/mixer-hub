@@ -1,6 +1,13 @@
 # PCB manufacturing files
 
-## V1.1 (recommended for new builds)
+## V1.1 single-board option (prototype)
+
+- [MixerHub-V1.1-Single-Gerbers.zip](../MixerHub-V1.1-Single-Gerbers.zip) — one consolidated PCB per MixerHub, replacing the separate V1.1 button and slider boards.
+- Specifications: 2 copper layers, nominal 1.6 mm thickness, 99.5 × 151.5 mm outline. Upload the ZIP as one order. The established two-board files below remain available as a budget alternative.
+- **Recommended manufacturer: JLCPCB.** Example quote checked by the builder on 23 December 2026 for five bare single boards delivered to Australia: approximately A$32–41 including shipping at JLCPCB, compared with A$70 including shipping at PCBWay. Prices and delivery times vary by destination and options; compare actual checkout totals.
+- Copper, solder mask, outline and drill geometry were compared against the synchronized schematic-review board. The original layout's eight open 5V/DIN groups represent external LED strip interconnections; install and verify strip wiring and power continuity rather than bridging those groups on the PCB. Review remaining silkscreen warnings. This variant has not yet been fabricated, electrically tested as assembled hardware, or physically fitted to the enclosure. Check fit and manufacturer Gerber preview before ordering a small prototype batch.
+
+## V1.1 two-board option (established, budget alternative)
 
 | Board | Gerber and drill ZIP |
 | --- | --- |
